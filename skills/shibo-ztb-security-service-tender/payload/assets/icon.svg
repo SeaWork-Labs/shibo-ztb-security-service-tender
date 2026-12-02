@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="安保服务招标查询助手">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#103022"/>
+      <stop offset="1" stop-color="#2A7A58"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#56AC84"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#8CCEAE"/>
+
+  <!-- shield -->
+  <path d="M340 300 L684 300 L684 560 L512 810 L340 560 Z" fill="#FFFFFF"/>
+
+  <!-- five-point star -->
+  <polygon fill="#0E3A26" points="512.0,330.0 541.4,411.5 628.0,414.3 559.6,467.5 583.7,550.7 512.0,502.0 440.3,550.7 464.4,467.5 396.0,414.3 482.6,411.5"/>
+
+  <!-- swallow-tail ribbon across the lower shield -->
+  <polygon fill="#FFDE8C" points="360,600 664,600 664,656 360,656"/>
+  <polygon fill="#FFDE8C" points="360,600 300,628 360,656"/>
+  <polygon fill="#FFDE8C" points="664,600 724,628 664,656"/>
+
+  <!-- golden ground line -->
+  <line x1="240" y1="860" x2="800" y2="860" stroke="#FFDE8C" stroke-width="20" stroke-linecap="round"/>
+</svg>
